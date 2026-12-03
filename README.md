@@ -1,10 +1,10 @@
 # Tangyuan Catch — built from one prompt
 
-[![bounty](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800)
-[![rank](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/PandiChang/tangyuan-catch-prompt-game-2/rank.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800)
-[![reward](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/PandiChang/tangyuan-catch-prompt-game-2/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800)
+[![bounty](https://make.fun/badge/u-kangdanker-quote-tweet-haniff-s-post-x-engagement-7b806bfc.svg)](https://make.fun/bounty/u-kangdanker-quote-tweet-haniff-s-post-x-engagement-7b806bfc)
+[![rank](https://make.fun/badge/u-kangdanker-quote-tweet-haniff-s-post-x-engagement-7b806bfc/PandiChang/tangyuan-catch-prompt-game-2/rank.svg)](https://make.fun/bounty/u-kangdanker-quote-tweet-haniff-s-post-x-engagement-7b806bfc)
+[![reward](https://make.fun/badge/u-kangdanker-quote-tweet-haniff-s-post-x-engagement-7b806bfc/PandiChang/tangyuan-catch-prompt-game-2/reward.svg)](https://make.fun/bounty/u-kangdanker-quote-tweet-haniff-s-post-x-engagement-7b806bfc)
 
-My AI agent built a tiny browser game from a single sentence, and I filmed the whole thing. The game is **捞汤圆 · Tangyuan Catch**: move a bowl with your mouse or arrow keys and catch the tangyuan falling from the sky.
+My AI agent built a tiny browser game from a single sentence, and I filmed the whole thing. The game is **汤圆 · Tangyuan Catch**: move a bowl with your mouse or arrow keys and catch the tangyuan falling from the sky.
 
 - 60 seconds on the clock, 3 lives
 - a normal tangyuan is worth **+10** points
